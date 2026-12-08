@@ -1,0 +1,4 @@
+make,model,year_from,year_to,engine,vin_patterns,engine_oil,engine_oil_litres,oil_filter,air_filter,cabin_filter,spark_plug,spark_plug_qty,transmission_oil,transmission_oil_litres,coolant,coolant_litres,brake_fluid,wiper_driver,wiper_passenger,staff_note
+Toyota,Camry,2018,2020,2.5 L petrol,4T1B?????J|4T1B?????K|4T1B?????L,0W-20+API SP|0W-16+API SP,4.5,04152-YZZA1,,,,4,Toyota WS,,Toyota SLLC,,DOT 3,26,18,SAMPLE · verify against the catalogue.
+Hyundai,Elantra,2017,2018,2.0 L petrol,5NPD?????H|5NPD?????J,5W-20+API SN,4.0,26300-35505,,,,4,SP-IV,,Hyundai phosphate,,DOT 3,26,16,SAMPLE · verify against the catalogue.
+Mercedes-Benz,C 300,2015,2018,2.0 L turbo petrol,55SWF4???G|55SWF4???H|55SWF4???F,5W-40+MB 229.5|0W-40+MB 229.5,,A2701800109,,,,4,MB 236.14,,MB 325.0,,MB 331.0,24,22,SAMPLE · verify against the catalogue.
